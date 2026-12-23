@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>جواب ليك في 2027</title>
+<meta name="claude:search" content="تهنئة رومانسية برأس السنة 2027 بالعربي. عد تنازلي ثم جواب يتفتح بالضغط، مع قلوب صغيرة وموسيقى هادئة. Romantic New Year countdown love letter.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Playpen+Sans+Arabic:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#4a1030;--ink:#ffe9ee;--pink:#ff8fab;--paper:#fff3ec;--text:#5a1736;--seal:#c2185b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0;background:var(--bg)}
+body{color:var(--ink);font-family:"Aref Ruqaa",serif;text-align:center;display:flex;flex-direction:column;align-items:center;overflow:auto}
+main{margin:auto;padding:16px;position:relative;z-index:1;max-width:420px}
+h1{font-size:2.4rem;margin:0 0 16px;color:var(--pink)}
+#c{display:flex;gap:8px;justify-content:center;font-size:1.1rem}
+#c div{width:19vw;max-width:86px}
+b{display:block;font-size:2.2rem}
+button{font:inherit;cursor:pointer}
+#env{width:min(280px,80vw);aspect-ratio:3/2;border:0;border-radius:8px;position:relative;background:var(--paper);margin:24px auto;display:block}
+#env:before{content:"";position:absolute;inset:0;background:var(--pink);clip-path:polygon(0 0,100% 0,50% 58%)}
+#env span{position:absolute;top:58%;left:50%;transform:translate(-50%,-50%);font-size:3rem;color:var(--seal)}
+#letter{background:var(--paper);color:var(--text);padding:24px;border-radius:8px;font-size:1.15rem;line-height:2.1;font-family:"Playpen Sans Arabic","Aref Ruqaa",cursive}
+i{position:fixed;bottom:-30px;font-style:normal;color:var(--pink);opacity:.55;animation:up linear infinite;pointer-events:none}
+@keyframes up{to{transform:translateY(-110vh) rotate(30deg)}}
+@media(prefers-reduced-motion:reduce){i{display:none}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<section id="wait" dir="ltr"><h1>Specially to my love Didaaaaa ♥</h1><p>A letter is waiting for you. It opens when 2027 begins.</p>
+<div id="c"><div><b id="d"></b>Days</div><div><b id="h"></b>Hours</div><div><b id="n"></b>Mins</div><div><b id="s"></b>Secs</div></div></section>
+<section id="ready" hidden><h1>كل سنة وانتِ طيبه يا ديدا</h1><button id="env" aria-label="افتح الجواب"><span>♥</span></button><p>دوسي على الجواب</p></section>
+<section id="letter" hidden>كل سنة وانتِ طيبه يا احلى و اجمل ديدا في الدنيا إن شاء الله السنه دي يكون فيها خير كتير ليكي و تحققي كل الي بتحلمي بيه و تعيشي مبسوطه و سط الي بتحبيهم و بيحبوكي.<br><br>مش عارف ليه معرفتش ابطل احبك وكان نفسي تستوعبي انا حبيتك قد ايه ع الاقل كان ممكن تحبيني ربع الحب ده مكانش في ايدي حاجه اقدر اعملها و معملتهاش و في حاجات كتير مكانتش مساعده اولهم المسافه الي بينا بس ميتهيأليش ان الحب بيفرق معاه مسافات الي عايز حاجه بيعملها مفيش حاجه صعبه<br><br>بس في الاخر محدش عارف الدنيا راحه فين و ماشيه ازاي كل واحد ماشي في الدنيا على حسب ما القدر بيحدفه محدش يعرف هيبقى مع مين بكره و هيعيش مع مين و محدش يعرف هيموت امتى يمكن الي مستني الحاجه دي يكون متقدر ليه ان هيموت قبل ما يوصلها كل حاجه في علم الغيب<br><br>بس مهما القدر بيغير حاجات عمر ما حبي ليكي هيتغير مش قادر افهم ايه الي مخليني ماشك فيكي بعد كل ده بس هو الحب كده مش ب ايد حد ان يغيره و الحب مش اني اشوف حد واحبه الحب اكبر من كده بكتير يمكن عشان كده حبيتك و عشان كده الي شوفتهم قبل كده محبتهمش كده رغم اني شوفتهم بس محبتش حد كده،<br><br>بس في الاخر حبيت اقولك كل سنه و انتِ طيبه إن شاء الله الايام الي جايه تكون كلها خير ليكي و تكوني مبسوطه مع الي بتحبيهم و يارب تكون الرساله عجبتك.❤️</section>
+</main>
+<button id="snd" dir="ltr" style="position:relative;z-index:1;background:none;color:var(--ink);border:1px solid var(--pink);border-radius:99px;padding:8px 20px;margin:8px;flex:none">♪ Play music</button>
+<script>
+const $=i=>document.getElementById(i),end=new Date(2027,0,1);let opened=false;
+function tick(){const x=location.hash==='#preview'?0:Math.max(0,Math.ceil((end-Date.now())/1000));
+$('d').textContent=Math.floor(x/86400);$('h').textContent=Math.floor(x/3600)%24;$('n').textContent=Math.floor(x/60)%60;$('s').textContent=x%60;
+$('wait').hidden=!x;$('ready').hidden=!!x||opened}
+tick();setInterval(tick,500);addEventListener('hashchange',tick);
+for(let k=0;k<22;k++){const h=document.createElement('i');h.textContent='♥';h.style.cssText=`left:${Math.random()*100}%;font-size:${10+Math.random()*14}px;animation-duration:${8+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;document.body.appendChild(h)}
+let a,timer,i=0;
+const chords=[[174.6,261.6,329.6,440],[164.8,246.9,329.6,392],[146.8,220,261.6,349.2],[130.8,196,261.6,329.6]];
+function tone(f,len,vol,type){const o=a.createOscillator(),g=a.createGain(),t=a.currentTime;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.15);g.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(g).connect(a.destination);o.start(t);o.stop(t+len)}
+function note(){const c=chords[Math.floor(i/6)%4],k=i%6;tone(c[[0,1,2,3,2,1][k]],3,.09,'sine');if(k===3)tone(c[3]*2,3.5,.035,'sine');i++}
+function music(){if(timer){clearInterval(timer);timer=0;a.suspend()}else{a=a||new(window.AudioContext||window.webkitAudioContext)();a.resume();note();timer=setInterval(note,750)}$('snd').textContent=timer?'❚❚ Pause music':'♪ Play music'}
+$('snd').onclick=music;
+$('env').onclick=()=>{opened=true;$('ready').hidden=true;$('letter').hidden=false};
+</script>
+</body>
+</html>
